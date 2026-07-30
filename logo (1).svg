@@ -1,0 +1,36 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- badge -->
+  <rect x="4" y="4" width="192" height="192" rx="44" fill="url(#bg)"/>
+
+  <!-- ascending candlesticks, doubling as a bar chart -->
+  <g>
+    <rect x="54" y="118" width="16" height="46" rx="4" fill="url(#bars)" opacity="0.55"/>
+    <rect x="59" y="106" width="6" height="16" fill="url(#bars)" opacity="0.55"/>
+
+    <rect x="86" y="98" width="16" height="66" rx="4" fill="url(#bars)" opacity="0.75"/>
+    <rect x="91" y="84" width="6" height="20" fill="url(#bars)" opacity="0.75"/>
+
+    <rect x="118" y="72" width="16" height="92" rx="4" fill="url(#bars)" opacity="0.9"/>
+    <rect x="123" y="58" width="6" height="20" fill="url(#bars)" opacity="0.9"/>
+
+    <rect x="150" y="48" width="16" height="116" rx="4" fill="#FFFFFF"/>
+    <rect x="155" y="34" width="6" height="20" fill="#FFFFFF"/>
+  </g>
+
+  <!-- breakout arrow tracing the highs -->
+  <path d="M50 108 L88 82 L120 60 L152 32"
+        stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M132 32 L152 32 L152 52"
+        stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
