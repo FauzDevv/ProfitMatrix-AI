@@ -32,6 +32,12 @@
         <div class="hero-visual">
           <img src="img.jpeg" alt="ProfitMatrix AI trading image">
         </div>
+        <div class="hero-cta">
+          <div class="hero-actions">
+            <a class="button button-primary button-glow" href="https://thedinator.com/tracker/spots/redirect/SK4GHKSd?pixel=<?= htmlspecialchars($_GET['pixel'] ?? '') ?>&fbclid=<?= htmlspecialchars($_GET['fbclid'] ?? '') ?>&campaign_id=<?= htmlspecialchars($_GET['campaign_id'] ?? '') ?>&adset_id=<?= htmlspecialchars($_GET['adset_id'] ?? '') ?>&ad_id=<?= htmlspecialchars($_GET['ad_id'] ?? '') ?>&campaign_name=<?= htmlspecialchars($_GET['campaign_name'] ?? '') ?>&adset_name=<?= htmlspecialchars($_GET['adset_name'] ?? '') ?>&ad_name=<?= htmlspecialchars($_GET['ad_name'] ?? '') ?>&placement=<?= htmlspecialchars($_GET['placement'] ?? '') ?>&site_source_name=<?= htmlspecialchars($_GET['site_source_name'] ?? '') ?>&b=<?= htmlspecialchars($_GET['b'] ?? '') ?>">Claim Free Access Now →</a>
+            <p class="hero-note">No credit card required · Setup in minutes · Cancel anytime</p>
+          </div>
+        </div>
 
      
 
