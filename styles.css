@@ -514,6 +514,10 @@ a {
     width: 100%;
   }
 
+  .hero-cta {
+    display: none;
+  }
+
   /* Stats section — maintain ticker on mobile */
   .stats-row {
     max-width: 100%;
